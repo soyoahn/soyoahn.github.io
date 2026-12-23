@@ -7,6 +7,7 @@ layout: default
 
 ## <font color="#038C73">Books Read</font>
 2026
+- **The Wizard of Oz by L. Frank Baum** <font color="gray">{ audiobook on the long canyon commute }</font>
 - **Misery by Stephen King** <font color="gray">{ book club read }</font>
 - **A Gentleman in Moscow by Amor Towles** <font color="gray">{ i saw many parallels to present day. erasing history to manufacture a new reality. overseeking convenience and comforts to avoid the pain and difficulties of life--which also happens to void oneself of experiencing some of life's greatest treasures. }</font>
 - **The Checklist Manifesto by Atul Gawande** <font color="gray">{ i've had this on my kindle for over a decade and finally read it while waiting for baby #3 to arrive. unexpected: totally great principles of technical writing lie within. }</font>
